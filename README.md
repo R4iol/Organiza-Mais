@@ -7,9 +7,9 @@
 
 ## 1. Descrição Funcional
 
-- **Problema Resolvido:** `[O Organiza+ IFAP facilita a organização e conclusão das tarefas do cotidiano e compromissos escolares e pessoais com lembretes ao longo do dia, dando a possibilidade ao estudante do IFAP de ter uma organização mais autônoma e ter mais responsabilidades com seus compromissos.]`
+- **Problema Resolvido:** `[O Organiza+ IFAP busca ajudar estudantes do IFAP que enfrentam dificuldades para organizar suas atividades escolares, lembrar de prazos e acompanhar seus compromissos. Por meio de ferramentas de organização e recursos de gamificação, o aplicativo facilita o acompanhamento das responsabilidades escolares e incentiva uma rotina de estudos mais organizada.]`
 - **Público-Alvo:** `[Dicentes do IFAP.]`
-- **Principais Funcionalidades:**
+- **Principais Funcionalidades:** `[O Organiza+ IFAP permite organizar tarefas, deveres, atividades e eventos escolares em um só lugar. O aplicativo conta com sistema de pontuação (XP), ranking, conquistas, desafios e personalização do perfil, incentivando os estudantes a desenvolverem hábitos de organização, autonomia e responsabilidade.]`
   - Cadastro de contas, login local e tela de **Perfil** editável (`localStorage`);
   - Listagem dinâmica de registros de tarefas e eventos;
   - Cadastro de novos itens com persistência local (`localStorage`);
@@ -22,7 +22,7 @@
 
 ## 2. Link do Aplicativo Online
 
-**Acesse o aplicativo funcionando:** `[Cole aqui a URL do seu GitHub Pages — ex.: https://seu-usuario.github.io/meu-app-ifap/]`
+**Acesse o aplicativo funcionando:** `[https://r4iol.github.io/Organiza-Mais/]`
 
 ---
 
