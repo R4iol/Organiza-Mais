@@ -51,7 +51,7 @@ Preencha esta tabela com os dados oficiais do projeto para compor o dossiê de *
 | **Versão atual** | `V1.3.1` |
 | **Data da Versão Final** | `[13/12/2026]` |
 | **Algoritmo de Hash** | `SHA-512` |
-| **Resumo Digital (Hash SHA-512)** | `[Cole aqui o código hexadecimal SHA-512 gerado do arquivo .zip do código-fonte]` |
+| **Resumo Digital (Hash SHA-512)** | `[C457C04E81441CDD62E9538E5AAADA7C381864F922791DE73D222038D0F7B457006CEEDCE30BF3C98C13F2E93C9FD58A3F8222DDDB21F97AEEF76A03FCE4ABD4]` |
 
 ---
 
