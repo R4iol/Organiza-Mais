@@ -47,8 +47,8 @@ Preencha esta tabela com os dados oficiais do projeto para compor o dossiê de *
 | **Campo de Aplicação** | `[Educação / Tecnologia]` |
 | **Autores (Nome Completo)** | `[Gabriel Raiol Passo]`, `[Carlly Vanessa Pereira de Paiva]` |
 | **Turma / Instituição** | `Curso de Desenvolvimento de Apps — Instituto Federal do Amapá (IFAP)` |
-| **Titularidade** | `[Nome do Titular dos Direitos — Aluno(a) ou Instituição conforme orientação da coordenação]` |
-| **Data da Versão Final** | `[DD/MM/AAAA]` |
+| **Titularidade** | `[Instituto Federal do Amapá (IFAP)]` |
+| **Data da Versão Final** | `[Sem versão final]` |
 | **Algoritmo de Hash** | `SHA-512` |
 | **Resumo Digital (Hash SHA-512)** | `[Cole aqui o código hexadecimal SHA-512 gerado do arquivo .zip do código-fonte]` |
 
