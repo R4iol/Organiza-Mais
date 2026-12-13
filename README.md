@@ -1,4 +1,4 @@
-# [Organiza+]
+# [Organiza+ IFAP]
 
 > **Template Base PWA — Curso de Desenvolvimento de Apps (IFAP)**  
 > Substitua os campos entre `[colchetes]` pelas informações reais do seu projeto antes de publicar e enviar para o registro no INPI.
@@ -7,11 +7,11 @@
 
 ## 1. Descrição Funcional
 
-- **Problema Resolvido:** `[O Organiza+ IFAP facilita a organização e conclusão das tarefas do cotidiano e compromissos escolares e pessoais, dando a possibilidade ao estudante do IFAP de ter uma organização mais autônoma e ter mais responsabilidades com seus compromissos.]`
+- **Problema Resolvido:** `[O Organiza+ IFAP facilita a organização e conclusão das tarefas do cotidiano e compromissos escolares e pessoais com lembretes ao longo do dia, dando a possibilidade ao estudante do IFAP de ter uma organização mais autônoma e ter mais responsabilidades com seus compromissos.]`
 - **Público-Alvo:** `[Dicentes do IFAP.]`
-- **Principais Funcionalidades:** `[.]`
+- **Principais Funcionalidades:**
   - Cadastro de contas, login local e tela de **Perfil** editável (`localStorage`);
-  - Listagem dinâmica de registros com busca em tempo real;
+  - Listagem dinâmica de registros de tarefas e eventos;
   - Cadastro de novos itens com persistência local (`localStorage`);
   - Visualização detalhada em modal e exclusão segura;
   - Interface responsiva Mobile-First instalável na tela inicial do celular (PWA).
@@ -29,7 +29,7 @@
 ## 3. Tecnologias Utilizadas
 
 - **HTML5** semântico (estrutura das telas, formulários e modal);
-- **CSS3 + Tailwind CSS** (estilização responsiva Mobile-First e variáveis globais de tema);
+- **CSS3** (estilização responsiva Mobile-First e variáveis globais de tema);
 - **JavaScript (ES6+)** puro (manipulação do DOM, CRUD completo e persistência em `localStorage`);
 - **PWA (Progressive Web App)** com `manifest.json` e Service Worker (`sw.js`) em estratégia *Network-First*.
 
@@ -48,7 +48,7 @@ Preencha esta tabela com os dados oficiais do projeto para compor o dossiê de *
 | **Autores (Nome Completo)** | `[Gabriel Raiol Passo]`, `[Carlly Vanessa Pereira de Paiva]` |
 | **Turma / Instituição** | `Curso de Desenvolvimento de Apps — Instituto Federal do Amapá (IFAP)` |
 | **Titularidade** | `[Instituto Federal do Amapá (IFAP)]` |
-| **Data da Versão Final** | `[Sem versão final]` |
+| **Data da Versão Final** | `[DD/MM/AAAA]` |
 | **Algoritmo de Hash** | `SHA-512` |
 | **Resumo Digital (Hash SHA-512)** | `[Cole aqui o código hexadecimal SHA-512 gerado do arquivo .zip do código-fonte]` |
 
