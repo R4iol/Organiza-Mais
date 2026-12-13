@@ -1,4 +1,4 @@
-/* Ranking da Jornada (V1.2). Usa o XP existente (current.xp / current.xpByDay). Carregado antes de app.js. */
+/* Ranking da Jornada (V1.2/V1.3). Usa o XP existente (current.xp / current.xpByDay). Carregado antes de app.js. */
 const DEMO_RANK='organiza_ifap_v12_rank_demo';let rankTab='weekly';
 const RankingStore={mode:()=>'local',list:()=>readUsers()}; // ponto de troca para um banco compartilhado
 const cats=[[1,'Campeão','👑','gold'],[2,'Vice-campeão','🥈','silver'],[3,'Terceiro colocado','🥉','bronze'],[10,'Destaques','⭐','star'],[25,'Elite da Jornada','💎','elite'],[50,'Estudantes dedicados','📚','ded'],[1e9,'Participantes','🌱','part']];
@@ -7,7 +7,7 @@ function inPeriod(d,tab){if(!d)return false;return tab==='general'||(tab==='week
 function rankStats(u,tab){const ok=(u.tasks||[]).filter(t=>valid(t)&&inPeriod(t.doneDate,tab)||tab==='general'&&valid(t));
  const xp=tab==='general'?u.xp:Object.entries(u.xpByDay||{}).reduce((s,[d,v])=>s+(inPeriod(d,tab)?v:0),0);
  return{id:u.id,name:u.username,photo:u.photo,demo:!!u.demo,xp:Math.max(0,xp||0),tasks:ok.length,punctual:ok.filter(t=>t.due&&t.doneDate<=t.due).length}}
-function rankRows(tab,showDemo){const rows=RankingStore.list().filter(u=>showDemo||!u.demo).map(u=>rankStats(u.id===current.id?current:u,tab));
+function rankRows(tab,showDemo){const rows=RankingStore.list().filter(u=>showDemo||!u.demo).map(u=>rankStats(current&&u.id===current.id?current:u,tab));
  rows.sort((a,b)=>b.xp-a.xp||b.tasks-a.tasks||b.punctual-a.punctual||a.name.localeCompare(b.name));
  rows.forEach((r,i)=>{const p=rows[i-1];r.pos=p&&p.xp===r.xp&&p.tasks===r.tasks&&p.punctual===r.punctual?p.pos:i+1});return rows}
 const rAv=r=>r.photo?`<img src="${r.photo}" alt="">`:'✿';
