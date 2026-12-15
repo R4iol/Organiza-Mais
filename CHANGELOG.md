@@ -1,6 +1,12 @@
 # Histórico de versões — Organiza+ IFAP
 
-## V1.3.2
+## V1.3.2 (correções finais, cache `organiza-ifap-v7`)
+- Corrigida a imagem do mascote na tela de login (`assets/axolote.jpeg`).
+- Substituídos por ícones Lucide os símbolos ▤ ▦ ◷ ✦ e os avatares provisórios ✿ (agora `user-round`).
+- **Disciplinas:** botão "Gerenciar" na tela de tarefas. Disciplinas personalizadas podem ser criadas, renomeadas (atualiza as tarefas) e removidas (as tarefas nunca são apagadas: vão para "Sem disciplina" ou outra disciplina escolhida). As 10 padrão não podem ser renomeadas/removidas.
+- **Notificações:** ao "Limpar", avisos de prazo/evento que continuarem válidos voltam no dia seguinte (uma vez por dia, sem duplicar); "Restaurar avisos" os traz de volta na hora. Conquistas não se repetem.
+- **Eventos com data final opcional** (`endDate`); eventos antigos de uma data continuam iguais. Aparecem em todos os dias do período no calendário, na agenda e nos avisos.
+
 - **Ícones:** sprite SVG Lucide embutido no `index.html` (funciona offline) na navegação, cabeçalho, menu do perfil, botões de adicionar/editar/apagar/fechar. Emojis das medalhas e de mensagens foram mantidos por serem decorativos.
 - **Mascote:** o ícone roxo (`icon.svg`) foi removido; o axolote (`assets/axolote.jpeg`) gerou PNGs 32/180/192/512 e uma versão maskable para favicon, cabeçalho e PWA (`manifest.json`).
 - **Calendário** mensal (Início > Calendário): navegação por mês, dia atual, marcadores (pendente, concluída, atrasada, evento), lista do dia e edição pelos próprios cartões. Datas em texto AAAA-MM-DD, sem conversão de fuso.

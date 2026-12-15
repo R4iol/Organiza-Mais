@@ -10,7 +10,7 @@ function rankStats(u,tab){const ok=(u.tasks||[]).filter(t=>valid(t)&&inPeriod(t.
 function rankRows(tab,showDemo){const rows=RankingStore.list().filter(u=>showDemo||!u.demo).map(u=>rankStats(current&&u.id===current.id?current:u,tab));
  rows.sort((a,b)=>b.xp-a.xp||b.tasks-a.tasks||b.punctual-a.punctual||a.name.localeCompare(b.name));
  rows.forEach((r,i)=>{const p=rows[i-1];r.pos=p&&p.xp===r.xp&&p.tasks===r.tasks&&p.punctual===r.punctual?p.pos:i+1});return rows}
-const rAv=r=>r.photo?`<img src="${r.photo}" alt="">`:'✿';
+const rAv=r=>r.photo?`<img src="${r.photo}" alt="">`:ic('user-round');
 function renderRanking(){if(!current||!$('rank-list'))return;const show=localStorage.getItem(DEMO_RANK)==='1';$('rank-demo').checked=show;
  const rows=rankRows(rankTab,show),me=rows.find(r=>r.id===current.id),lab={weekly:'nesta semana',monthly:'neste mês',general:'no total'}[rankTab];
  if(!me)$('rank-me').innerHTML='<b>Sua conta é demonstrativa e está oculta.</b><p>Ative “Mostrar conta demonstrativa” abaixo para vê-la na lista.</p>';

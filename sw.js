@@ -1,4 +1,4 @@
-const PREFIX='organiza-ifap-',CACHE=PREFIX+'v6';
+const PREFIX='organiza-ifap-',CACHE=PREFIX+'v7';
 const FILES=['./','./index.html','./style.css','./app.js','./config.js','./ranking.js','./extras.js','./manifest.json','./assets/axolote.jpeg','./assets/axolote-192.png','./assets/axolote-512.png','./assets/axolote-maskable-512.png','./assets/apple-touch-icon.png','./assets/favicon-32.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting())));
 // apaga somente caches deste app (prefixo próprio); caches de outros projetos da mesma origem são preservados
