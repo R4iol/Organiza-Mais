@@ -1,15 +1,12 @@
 # [Organiza+ IFAP]
 
-> **Template Base PWA — Curso de Desenvolvimento de Apps (IFAP)**  
-> Substitua os campos entre `[colchetes]` pelas informações reais do seu projeto antes de publicar e enviar para o registro no INPI.
-
 ---
 
 ## 1. Descrição Funcional
 
-- **Problema Resolvido:** `[O Organiza+ IFAP busca ajudar estudantes do IFAP que enfrentam dificuldades para organizar suas atividades escolares, lembrar de prazos e acompanhar seus compromissos. Por meio de ferramentas de organização e recursos de gamificação, o aplicativo facilita o acompanhamento das responsabilidades escolares e incentiva uma rotina de estudos mais organizada.]`
-- **Público-Alvo:** `[Dicentes do IFAP]`
-- **Principais Funcionalidades:** `[O Organiza+ IFAP permite organizar tarefas, deveres, atividades e eventos escolares em um só lugar. O aplicativo conta com sistema de pontuação (XP), ranking, conquistas, desafios e personalização do perfil, incentivando os estudantes a desenvolverem hábitos de organização, autonomia e responsabilidade..]`
+- **Problema Resolvido:** `O Organiza+ IFAP busca ajudar estudantes do IFAP que enfrentam dificuldades para organizar suas atividades escolares, lembrar de prazos e acompanhar seus compromissos. Por meio de ferramentas de organização e recursos de gamificação, o aplicativo facilita o acompanhamento das responsabilidades escolares e incentiva uma rotina de estudos mais organizada.`
+- **Público-Alvo:** `Dicentes do IFAP`
+- **Principais Funcionalidades:** `O Organiza+ IFAP permite organizar tarefas, deveres, atividades e eventos escolares em um só lugar. O aplicativo conta com sistema de pontuação (XP), ranking, conquistas, desafios e personalização do perfil, incentivando os estudantes a desenvolverem hábitos de organização, autonomia e responsabilidade.`
   - Cadastro de contas, login local e tela de **Perfil** editável (`localStorage`);
   - Listagem dinâmica de registros de tarefas e eventos;
   - Cadastro de novos itens com persistência local (`localStorage`);
@@ -37,21 +34,20 @@
 
 ## 4. Ficha Técnica para Registro no INPI (e-Software)
 
-Preencha esta tabela com os dados oficiais do projeto para compor o dossiê de **Registro de Programa de Computador no INPI**:
 
 | Campo | Informação |
 | :--- | :--- |
-| **Título do Programa** | `[Organiza+ IFAP]` |
+| **Título do Programa** | `Organiza+ IFAP` |
 | **Linguagens de Programação** | `HTML5`, `CSS3`, `JavaScript` |
-| **Tipo de Programa** | `[Aplicativo]` |
-| **Campo de Aplicação** | `[Educação / Tecnologia]` |
-| **Autores (Nome Completo)** | `[Gabriel Raiol Passo]`, `[Carlly Vanessa Pereira de Paiva]` |
+| **Tipo de Programa** | `Aplicativo` |
+| **Campo de Aplicação** | `Educação / Tecnologia` |
+| **Autores (Nome Completo)** | `Gabriel Raiol Passo`, `Carlly Vanessa Pereira de Paiva` |
 | **Turma / Instituição** | `Curso de Desenvolvimento de Apps — Instituto Federal do Amapá (IFAP)` |
-| **Titularidade** | `[Instituto Federal do Amapá (IFAP)]` |
+| **Titularidade** | `Instituto Federal do Amapá (IFAP)` |
 | **Versão atual** | `V1.3.1` |
-| **Data da Versão Final** | `[Sem versão final]` |
+| **Data da Versão Final** | `Sem versão final` |
 | **Algoritmo de Hash** | `SHA-512` |
-| **Resumo Digital (Hash SHA-512)** | `[Cole aqui o código hexadecimal SHA-512 gerado do arquivo .zip do código-fonte]` |
+| **Resumo Digital (Hash SHA-512)** | `Cole aqui o código hexadecimal SHA-512 gerado do arquivo .zip do código-fonte` |
 
 ---
 
