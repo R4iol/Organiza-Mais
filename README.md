@@ -19,7 +19,7 @@
 
 ## 2. Link do Aplicativo Online
 
-**Acesse o aplicativo funcionando:** `[https://r4iol.github.io/Organiza-Mais/]`
+**Acesse o aplicativo funcionando:** `https://r4iol.github.io/Organiza-Mais/`
 
 ---
 
