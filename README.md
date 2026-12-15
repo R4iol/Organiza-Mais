@@ -1,4 +1,4 @@
-# [Organiza+ IFAP]
+# Organiza+ IFAP
 
 ---
 
@@ -47,7 +47,7 @@
 | **Versão atual** | `V1.3.1` |
 | **Data da Versão Final** | `Sem versão final` |
 | **Algoritmo de Hash** | `SHA-512` |
-| **Resumo Digital (Hash SHA-512)** | `Cole aqui o código hexadecimal SHA-512 gerado do arquivo .zip do código-fonte` |
+| **Resumo Digital (Hash SHA-512)** | `DD7AAEAC290A02939EC877725CF8E3AAD4D327DF9B2D9FEE6E8F1071510BE8D2E3B55168B0A13880A3FEE50480798A20AD107120E0575A0F65BB7A720FA3E37C` |
 
 ---
 
