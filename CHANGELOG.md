@@ -1,5 +1,15 @@
 # Histórico de versões — Organiza+ IFAP
 
+## V1.3.2
+- **Ícones:** sprite SVG Lucide embutido no `index.html` (funciona offline) na navegação, cabeçalho, menu do perfil, botões de adicionar/editar/apagar/fechar. Emojis das medalhas e de mensagens foram mantidos por serem decorativos.
+- **Mascote:** o ícone roxo (`icon.svg`) foi removido; o axolote (`assets/axolote.jpeg`) gerou PNGs 32/180/192/512 e uma versão maskable para favicon, cabeçalho e PWA (`manifest.json`).
+- **Calendário** mensal (Início > Calendário): navegação por mês, dia atual, marcadores (pendente, concluída, atrasada, evento), lista do dia e edição pelos próprios cartões. Datas em texto AAAA-MM-DD, sem conversão de fuso.
+- **Disciplinas:** lista padrão (10 disciplinas) + nomes digitados pelo estudante; filtro por disciplina, filtro "Atrasadas" e resumo por disciplina. Tarefas antigas sem disciplina aparecem como "Sem disciplina". **Ainda não há tela para renomear/remover disciplinas.**
+- **Central de notificações** (sino do cabeçalho): atrasadas, vencendo hoje, prazo em até 2 dias, eventos em até 3 dias e conquistas; lida/não lida, abrir atividade, marcar todas e limpar; sem duplicatas; respeita "lembretes" do perfil. **Os avisos só são verificados com o app aberto.**
+- **Jornada:** XP da semana e do mês, concluídas, pendentes, atrasadas, conquistas e gráfico dos últimos 14 dias (dados reais; histórico diário existe só a partir da V1.2).
+- **Service Worker:** cache `organiza-ifap-v6`; a ativação apaga só caches com o prefixo `organiza-ifap-`; offline não devolve mais `index.html` para CSS/JS/imagens (responde 503 com mensagem).
+- Foco visível para teclado e nomes acessíveis nos botões com ícone.
+
 ## V1.3.1
 - **Trocar senha** (Perfil > Trocar senha): valida a senha atual, mínimo de 6 caracteres, confirmação igual e nova senha diferente; opção de mostrar/ocultar. Não altera nenhum outro dado.
 - **Apagar conta** (Perfil > Zona de risco): aviso, senha atual e confirmação final; remove apenas os dados da própria conta (perfil, tarefas, eventos, XP, medalhas, missões, preferências e ranking) e encerra a sessão. Outras contas permanecem intactas.
